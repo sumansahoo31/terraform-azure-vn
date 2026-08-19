@@ -3,7 +3,13 @@ rgs = {
     name     = "rg-dhondhu"
     location = "centralindia"
   }
+  
+  rg2 = {
+    name     = "rg-Rondhu"
+    location = "centralindia"
+  }
 }
+
 vnets = {
   vnet1 = {
     name                = "vnet-dhondhu"
